@@ -12,3 +12,8 @@ Example:
                 }
         }
 ```
+
+The `masterToken` is returned by the `yarn blank-state` command on the preserve folder*.  This token is also stored in the `authorization` collection, as mentioned in the main README.
+
+
+* note: the service attempts to communicate with mongo on the 27019 non-default port, so if commands fail, you may need to start the service with `./run start:local` in order to expose the port outside docker when doing development or quick setups)
